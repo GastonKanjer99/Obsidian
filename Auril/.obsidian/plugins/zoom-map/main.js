@@ -3757,6 +3757,13 @@ var NumberPinPresetEditorModal = class extends import_obsidian12.Modal {
         if (n > 0) this.working.step = n;
       });
     });
+    new import_obsidian12.Setting(contentEl).setName("Hide below zero").setDesc(
+      "Hides the pin when its value is below 0. It remains clickable and keeps the hitbox/layout size of the value 0."
+    ).addToggle((tg) => {
+      tg.setValue(this.working.hideWhenNegative === true).onChange((on) => {
+        this.working.hideWhenNegative = on ? true : void 0;
+      });
+    });
     new import_obsidian12.Setting(contentEl).setName("Marker layer name (optional)").setDesc("New number pins use this marker layer; it is created if missing.").addText((t) => {
       var _a3;
       t.setValue((_a3 = this.working.layerName) != null ? _a3 : "");
@@ -3790,6 +3797,9 @@ var NumberPinPresetEditorModal = class extends import_obsidian12.Modal {
         1e-6,
         normalizeNumericValue(this.working.step, 1)
       );
+      if (!this.working.hideWhenNegative) {
+        delete this.working.hideWhenNegative;
+      }
       if (Number.isFinite(this.working.minValue) && Number.isFinite(this.working.maxValue) && this.working.minValue > this.working.maxValue) {
         [this.working.minValue, this.working.maxValue] = [
           this.working.maxValue,
@@ -7932,6 +7942,8 @@ var MapInstance = class extends import_obsidian22.MarkdownRenderChild {
     this.frameNaturalH = 0;
     this.ignoreNextModify = false;
     this.ro = null;
+    this.responsiveFloatObserver = null;
+    this.responsiveFloatLayoutRaf = null;
     this.calloutMo = null;
     this.ready = false;
     this.suppressContextMenuOnce = false;
@@ -9674,7 +9686,7 @@ ${yamlRaw}
     });
   }
   onunload() {
-    var _a2, _b2, _c, _d;
+    var _a2, _b2, _c, _d, _e;
     this.plugin.unregisterMapInstance(this);
     (_a2 = this.textController) == null ? void 0 : _a2.destroy();
     this.textController = null;
@@ -9685,7 +9697,12 @@ ${yamlRaw}
     this.tintedSvgCache.clear();
     (_b2 = this.tooltipEl) == null ? void 0 : _b2.remove();
     (_c = this.ro) == null ? void 0 : _c.disconnect();
-    (_d = this.calloutMo) == null ? void 0 : _d.disconnect();
+    (_d = this.responsiveFloatObserver) == null ? void 0 : _d.disconnect();
+    if (this.responsiveFloatLayoutRaf !== null) {
+      window.cancelAnimationFrame(this.responsiveFloatLayoutRaf);
+      this.responsiveFloatLayoutRaf = null;
+    }
+    (_e = this.calloutMo) == null ? void 0 : _e.disconnect();
     this.menuSession.destroy();
     this.disposeBitmaps();
     for (const byLod of this.svgBaseCache.values()) {
@@ -9761,7 +9778,7 @@ ${yamlRaw}
     );
     if (this.cfg.responsive) {
       setCssProps(this.el, {
-        width: "100%",
+        width: "auto",
         height: "auto"
       });
     } else {
@@ -10033,6 +10050,7 @@ ${yamlRaw}
       var _a3;
       return (_a3 = this.ro) == null ? void 0 : _a3.disconnect();
     });
+    this.setupResponsiveFloatObserver();
     if (pendingRestore && !this.cfg.responsive) {
       this.applyInitialView(pendingRestore.scale, pendingRestore.center);
     } else if (this.cfg.responsive) {
@@ -10064,6 +10082,88 @@ ${yamlRaw}
   updateResponsiveAspectRatio() {
     if (!this.imgW || !this.imgH) return;
     this.el.style.aspectRatio = `${this.imgW} / ${this.imgH}`;
+  }
+  scheduleResponsiveFloatLayout() {
+    if (!this.cfg.responsive) return;
+    if (this.responsiveFloatLayoutRaf !== null) {
+      window.cancelAnimationFrame(this.responsiveFloatLayoutRaf);
+    }
+    this.responsiveFloatLayoutRaf = window.requestAnimationFrame(() => {
+      this.responsiveFloatLayoutRaf = null;
+      this.applyResponsiveFloatLayout();
+    });
+  }
+  applyResponsiveFloatLayout() {
+    var _a2;
+    if (!this.cfg.responsive) {
+      setCssProps(this.el, {
+        width: null,
+        marginLeft: null,
+        marginRight: null
+      });
+      return;
+    }
+    const section = (_a2 = this.el.closest(".markdown-preview-section")) != null ? _a2 : this.el.parentElement;
+    if (!section) return;
+    const mapRect = this.el.getBoundingClientRect();
+    const sectionRect = section.getBoundingClientRect();
+    if (mapRect.width < 2 || sectionRect.width < 2) return;
+    let leftReserved = 0;
+    let rightReserved = 0;
+    for (const callout of Array.from(section.querySelectorAll(".callout"))) {
+      if (!(callout.compareDocumentPosition(this.el) & Node.DOCUMENT_POSITION_FOLLOWING)) {
+        continue;
+      }
+      const floatSide = this.getOwnerWindow().getComputedStyle(callout).float;
+      if (floatSide !== "left" && floatSide !== "right") continue;
+      const rect = callout.getBoundingClientRect();
+      if (rect.bottom <= mapRect.top + 1 || rect.top >= mapRect.bottom) {
+        continue;
+      }
+      if (floatSide === "right") {
+        rightReserved = Math.max(
+          rightReserved,
+          Math.max(0, sectionRect.right - rect.left)
+        );
+      } else {
+        leftReserved = Math.max(
+          leftReserved,
+          Math.max(0, rect.right - sectionRect.left)
+        );
+      }
+    }
+    const gap = 7.5;
+    const leftGap = leftReserved > 0 ? leftReserved + gap : 0;
+    const rightGap = rightReserved > 0 ? rightReserved + gap : 0;
+    const availableWidth = Math.max(
+      220,
+      Math.floor(sectionRect.width - leftGap - rightGap)
+    );
+    setCssProps(this.el, {
+      width: `${availableWidth}px`,
+      marginLeft: leftGap > 0 ? `${Math.ceil(leftGap)}px` : null,
+      marginRight: rightGap > 0 ? `${Math.ceil(rightGap)}px` : null
+    });
+  }
+  setupResponsiveFloatObserver() {
+    var _a2, _b2;
+    (_a2 = this.responsiveFloatObserver) == null ? void 0 : _a2.disconnect();
+    this.responsiveFloatObserver = null;
+    if (!this.cfg.responsive) return;
+    const section = (_b2 = this.el.closest(".markdown-preview-section")) != null ? _b2 : this.el.parentElement;
+    if (!section) return;
+    this.responsiveFloatObserver = new ResizeObserver(() => {
+      this.scheduleResponsiveFloatLayout();
+    });
+    this.responsiveFloatObserver.observe(this.el);
+    for (const callout of Array.from(section.querySelectorAll(".callout"))) {
+      this.responsiveFloatObserver.observe(callout);
+    }
+    this.register(() => {
+      var _a3;
+      return (_a3 = this.responsiveFloatObserver) == null ? void 0 : _a3.disconnect();
+    });
+    this.scheduleResponsiveFloatLayout();
   }
   disposeBitmaps() {
     const cache = this.plugin.imageCache;
@@ -11706,6 +11806,7 @@ ${yamlRaw}
   }
   onResize() {
     if (!this.ready || !this.data) return;
+    this.scheduleResponsiveFloatLayout();
     const oldVw = this.vw || 0;
     const oldVh = this.vh || 0;
     if (oldVw >= 2 && oldVh >= 2) {
@@ -17370,6 +17471,11 @@ ${(0, import_obsidian22.stringifyYaml)(fm).trimEnd()}
         const preset = textPreset != null ? textPreset : numberPreset;
         const style = (_e = preset == null ? void 0 : preset.style) != null ? _e : {};
         const scaleLike = isScaleLikeSticker(m);
+        const numberValue = m.type === "number" && numberPreset ? this.normalizeNumberPinValue(
+          (_f = m.numberPinValue) != null ? _f : numberPreset.initialValue,
+          numberPreset
+        ) : 0;
+        const hideNegativeNumberPin = m.type === "number" && !!(numberPreset == null ? void 0 : numberPreset.hideWhenNegative) && numberValue < 0;
         const parent = !isHud && !scaleLike ? host.createDiv({ cls: "zm-marker-inv" }) : host;
         if (parent !== host) {
           const invScale = this.cfg.responsive ? 1 : 1 / s;
@@ -17382,11 +17488,12 @@ ${(0, import_obsidian22.stringifyYaml)(fm).trimEnd()}
           textPin.addClass("zm-number-pin--active");
         }
         const stateText = m.type === "number" ? numberPreset ? this.formatNumberPinValue(
-          this.normalizeNumberPinValue(
-            (_f = m.numberPinValue) != null ? _f : numberPreset.initialValue,
-            numberPreset
-          )
+          // Keep the zero-sized visual/hitbox layout while hidden.
+          hideNegativeNumberPin ? 0 : numberValue
         ) : "(Missing number-pin preset)" : (_g = state == null ? void 0 : state.text) != null ? _g : textPreset ? "" : "(Missing text-pin preset)";
+        if (hideNegativeNumberPin) {
+          host.addClass("zm-number-pin--hidden");
+        }
         textPin.createSpan({
           cls: "zm-text-pin__text",
           text: stateText
@@ -17904,6 +18011,7 @@ ${(0, import_obsidian22.stringifyYaml)(fm).trimEnd()}
               return;
             }
             const items2 = this.applyPlayerRevealItems([
+              ...this.buildCopyMarkerMenuItems(m),
               {
                 label: "Activate number pin",
                 checked: this.activeNumberPinId === m.id,
@@ -17925,6 +18033,8 @@ ${(0, import_obsidian22.stringifyYaml)(fm).trimEnd()}
                       preset.minValue = updated.minValue;
                       preset.maxValue = updated.maxValue;
                       preset.step = updated.step;
+                      preset.hideWhenNegative = updated.hideWhenNegative;
+                      preset.hideWhenNegative = updated.hideWhenNegative;
                       preset.style = updated.style;
                       preset.layerName = updated.layerName;
                       preset.defaultHud = updated.defaultHud;
