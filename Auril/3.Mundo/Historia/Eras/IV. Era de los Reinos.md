@@ -19,12 +19,12 @@ Se caracterizó por el surgimiento de reinos, imperios, instituciones religiosas
 - Surgimiento de las principales naciones contemporáneas.
 - Aparición de [[Los Inigualables]].
 - Ascenso de Ajax el Invencible.
-- Fundación de la Alianza de los Pueblos Libres.
+- Fundación de la [[Alianza de los Pueblos Libres]].
 - Batalla de las Llanuras de Eryndal.
 
 ## Final de la era
 
-La derrota de Ajax en las Llanuras de Eryndal y la consolidación de la Alianza de los Pueblos Libres marcaron el comienzo de una nueva etapa en la historia continental.
+La derrota de Ajax en las Llanuras de Eryndal y la consolidación de la Alianza de los Pueblos Libres marcaron el comienzo de una nueva etapa en la historia continental y del [[Calendario del Alba]].
 
 ## Cronología
 

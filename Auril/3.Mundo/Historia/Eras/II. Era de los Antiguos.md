@@ -54,13 +54,13 @@ Entre ellos se encuentran:
 
 Las causas de la desaparición de las grandes civilizaciones antiguas todavía son objeto de debate.
 
-El progresivo deterioro del mundo antiguo dio paso a un período conocido como la [[03 - Era de la Ruptura|Era de la Ruptura]].
+El progresivo deterioro del mundo antiguo dio paso a un período conocido como la [[III. Era de la Ruptura|Era de la Ruptura]].
 
 ## Cronología
 
-- Era anterior: [[01 - Era Primordial|Era Primordial]]
+- Era anterior: [[I. Era Primordial|Era Primordial]]
     
-- Era posterior: [[03 - Era de la Ruptura|Era de la Ruptura]]
+- Era posterior: [[III. Era de la Ruptura|Era de la Ruptura]]
     
 
 #historia #eras
