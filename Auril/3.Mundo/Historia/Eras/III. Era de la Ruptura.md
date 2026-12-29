@@ -78,7 +78,7 @@ Los fenómenos registrados durante la Ruptura presentan similitudes con la actua
 
 ## Cronología
 
-- Era anterior: [[02 - Era de los Antiguos|Era de los Antiguos]]
-- Era posterior: [[04 - Era de los Reinos|Era de los Reinos]]
+- Era anterior: [[II. Era de los Antiguos|Era de los Antiguos]]
+- Era posterior: [[IV. Era de los Reinos|Era de los Reinos]]
 
 #historia #eras #ruptura
