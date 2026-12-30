@@ -12,6 +12,7 @@ Su objetivo es favorecer la cooperación diplomática, económica y defensiva si
 - [[Reino de Lethar]]: miembro.
 - [[Elyndor]]: miembro.
 - [[Drakkenfikken]]: miembro fundador.
+- [[Ciudad-Estado de Axioma|Axioma]]: miembro asociado con autonomía tecnológica.
 
 La [[Confederación de Karvorn]] permanece neutral. El resto de integrantes y la estructura institucional quedan por definir.
 
