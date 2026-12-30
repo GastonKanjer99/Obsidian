@@ -31,7 +31,7 @@ La saga sigue a Heskan, dracónido dorado y paladín de Devoción de Bahamut, y 
 
 ### Arco III — La guerra del Invencible (XXXV–LVI)
 - Ajax regresa a Drakkenfikken, exige sumisión y derrota brutalmente a Los Inigualables. Nathan sufre graves lesiones en su brazo derecho; Julius pierde temporalmente el acceso efectivo a su magia. El grupo evacua civiles y se retira a Valdoria. Ajax deja una guarnición.
-- Durante tres meses los héroes se recuperan y desarrollan nuevas capacidades. Nathan aprende precisión en el monasterio Piedra Serena; Julius estudia el Dominio en Elyndor; Maximilian organiza a los supervivientes del desierto; Shea funda la Guardia de la Loba; los Errantes coordinan la resistencia.
+- Durante tres meses los héroes se recuperan y desarrollan nuevas capacidades. Nathan aprende precisión en el monasterio Piedra Serena; Julius estudia el Dominio en [[Elyndor]]; Maximilian organiza a los supervivientes del desierto; Shea funda la Guardia de la Loba; los Errantes coordinan la resistencia.
 - Reconquistan Drakkenfikken y derrotan a un comandante imperial equipado con cristales que reproducen parcialmente el Dominio. La princesa impulsa la Alianza de los Pueblos Libres, unión voluntaria de naciones independientes.
 - Julius descubre en ruinas antiguas que Axioma era una ciudad científica flotante. Ajax fue su custodio mortal, vinculado al núcleo capaz de modificar condiciones físicas y mágicas. Con el tiempo convirtió la protección en autoridad absoluta.
 - Una diosa anónima vuelve a comunicarse con Julius. Él desarrolla la Sinfonía de los Pueblos Libres, magia distribuida que otros músicos pueden continuar incluso si él es silenciado.
@@ -60,7 +60,7 @@ La saga sigue a Heskan, dracónido dorado y paladín de Devoción de Bahamut, y 
 ### Aliados y antagonistas
 - **Bahamut:** Dragón de Platino; aparece como anciano con siete canarios. Su perdón no exige perfección. Concede a Heskan una segunda vida libre de obligaciones.
 - **Princesa del desierto:** nombre no establecido; superviviente de la capital destruida, esposa de Maximilian y figura diplomática de la Alianza.
-- **Darius Vhal:** comandante de los supervivientes del desierto. **Ingrid:** capitana de la Guardia de la Loba, sucesora operativa de Shea. **Maerith:** erudita élfica del Gran Archivo de Elyndor.
+- **Darius Vhal:** comandante de los supervivientes del desierto. **Ingrid:** capitana de la Guardia de la Loba, sucesora operativa de Shea. **Maerith:** erudita élfica del [[Elyndor#Gran Archivo de Elyndor|Gran Archivo de Elyndor]].
 - **Compañeros de Avernus:** hechicera quemada en vida y espadachín carismático; nombres no confirmados. Participan en ambas guerras.
 - **Shurek Saur:** rakshasa manipulador de contratos y almas; destruido en Phlegethos.
 - **Ajax el Invencible:** antiguo custodio de Axioma, conquistador. Cada observador lo percibía como miembro de su propia raza. Ojos dorados, armadura marfil y oro. Muerto en Eryndal. Su origen humano y conexión con el núcleo son propios de la continuación.
@@ -70,7 +70,7 @@ La saga sigue a Heskan, dracónido dorado y paladín de Devoción de Bahamut, y 
 - **[[Drakkenfikken]]:** isla y hogar de Los Inigualables; antiguo territorio de un dragón verde. Atacada dos veces por Ajax, liberada y reconstruida. Alberga el monumento de Heskan, su sepultura y la casa de los Errantes.
 - **Desierto de Tiamat:** escenario de guerra civil y destrucción de la capital por Ajax. El nombre de la capital y la situación política posterior no están fijados.
 - **Axioma:** ciudad flotante de los antiguos arquitectos, convertida en fortaleza imperial. Aterrizó en Eryndal y se reconstruye bajo autoridad de sus habitantes. Su tecnología se comparte entre academias; no está establecido que haya vuelto a volar.
-- **Eryndal:** llanuras de la batalla final y lugar del descenso de Axioma. **Valdoria:** puerto continental de refugio y reorganización. **Elyndor:** sede del Gran Archivo. **Piedra Serena:** monasterio de recuperación de Nathan.
+- **Eryndal:** llanuras de la batalla final y lugar del descenso de Axioma. **Valdoria:** puerto continental de refugio y reorganización. **[[Elyndor]]:** sede del Gran Archivo. **Piedra Serena:** monasterio de recuperación de Nathan.
 - **Tierra de los Caídos:** ruinas del Templo del Alba Sagrada, origen de la recuperación del Lucero. **Bosque del Viento del Norte:** escenario de la muerte de Ron. **Phlegethos:** cuarta capa infernal; Sendero de la Mentira Ardiente, Bastión de Harkoras, Forjas de los Condenados y Trono del Eco Roto.
 - **El Buen Viaje:** taberna en un pueblo costero sin nombre establecido. Lema: «Siempre hay lugar para uno más». Refugio privado de la compañía; su ubicación exacta es decisión del DM.
 - **Alianza de los Pueblos Libres:** cooperación voluntaria entre naciones soberanas, no un nuevo imperio. **Guardia de la Loba:** fuerza de protección, rescate y defensa de civiles. **Imperio de Ajax:** derrotado; sus legiones se rindieron progresivamente. No se ha fijado el destino de todas sus guarniciones.

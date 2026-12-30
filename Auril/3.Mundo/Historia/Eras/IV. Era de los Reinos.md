@@ -15,7 +15,7 @@ Se caracterizó por el surgimiento de reinos, imperios, instituciones religiosas
 ## Acontecimientos relevantes
 
 - Ascenso y caída del [[Imperio de Aurelian]].
-- Fundación del Gran Archivo de Elyndor.
+- Fundación del [[Elyndor#Gran Archivo de Elyndor|Gran Archivo de Elyndor]].
 - Surgimiento de las principales naciones contemporáneas.
 - Aparición de [[Los Inigualables]].
 - Ascenso de Ajax el Invencible.

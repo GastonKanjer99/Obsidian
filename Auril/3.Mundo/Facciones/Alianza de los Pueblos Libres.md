@@ -10,6 +10,7 @@ Su objetivo es favorecer la cooperación diplomática, económica y defensiva si
 
 - [[Reino de Valdoria]]: miembro fundador.
 - [[Reino de Lethar]]: miembro.
+- [[Elyndor]]: miembro.
 - [[Drakkenfikken]]: miembro fundador.
 
 La [[Confederación de Karvorn]] permanece neutral. El resto de integrantes y la estructura institucional quedan por definir.
