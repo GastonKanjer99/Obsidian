@@ -67,7 +67,7 @@ La saga sigue a Heskan, dracónido dorado y paladín de Devoción de Bahamut, y 
 - **Temerity Newgate:** antigua aventurera tiefling; su alma sigue ligada a Carceris. El nigromante convertido en lich permanece sellado allí. No se ha resuelto su destino.
 
 ## 4. Lugares y facciones
-- **Drakkenfikken:** isla y hogar de Los Inigualables; antiguo territorio de un dragón verde. Atacada dos veces por Ajax, liberada y reconstruida. Alberga el monumento de Heskan, su sepultura y la casa de los Errantes.
+- **[[Drakkenfikken]]:** isla y hogar de Los Inigualables; antiguo territorio de un dragón verde. Atacada dos veces por Ajax, liberada y reconstruida. Alberga el monumento de Heskan, su sepultura y la casa de los Errantes.
 - **Desierto de Tiamat:** escenario de guerra civil y destrucción de la capital por Ajax. El nombre de la capital y la situación política posterior no están fijados.
 - **Axioma:** ciudad flotante de los antiguos arquitectos, convertida en fortaleza imperial. Aterrizó en Eryndal y se reconstruye bajo autoridad de sus habitantes. Su tecnología se comparte entre academias; no está establecido que haya vuelto a volar.
 - **Eryndal:** llanuras de la batalla final y lugar del descenso de Axioma. **Valdoria:** puerto continental de refugio y reorganización. **Elyndor:** sede del Gran Archivo. **Piedra Serena:** monasterio de recuperación de Nathan.

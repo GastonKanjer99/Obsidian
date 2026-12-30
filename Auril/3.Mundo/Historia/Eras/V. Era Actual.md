@@ -9,7 +9,7 @@ Este acontecimiento marcó el inicio del [[Calendario del Alba]].
 ## Acontecimientos relevantes
 
 - Derrota y fragmentación del Imperio de Ajax.
-- Reconstrucción de Drakkenfikken.
+- Reconstrucción de [[Drakkenfikken]].
 - Reconstrucción de la ciudad de [[Axioma]].
 - Consolidación de la Alianza de los Pueblos Libres.
 - Retiro progresivo de [[Los Inigualables]].
