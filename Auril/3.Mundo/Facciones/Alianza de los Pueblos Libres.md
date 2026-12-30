@@ -6,7 +6,12 @@ Se consolidó tras la victoria en las Llanuras de Eryndal, acontecimiento que di
 
 Su objetivo es favorecer la cooperación diplomática, económica y defensiva sin sustituir la soberanía de sus integrantes. La Alianza no constituye un imperio ni ha eliminado las disputas entre sus miembros.
 
-Las naciones integrantes y su estructura institucional permanecen por definir.
+## Miembros conocidos
+
+- [[Reino de Valdoria]]: miembro fundador.
+- [[Reino de Lethar]]: miembro.
+
+La [[Confederación de Karvorn]] permanece neutral. El resto de integrantes y la estructura institucional quedan por definir.
 
 ## Referencias
 
