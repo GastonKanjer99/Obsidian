@@ -27,7 +27,7 @@ Sus investigaciones se centraron en comprender la naturaleza de la realidad y de
 
 ## Legado
 
-Su principal legado conocido es la propia ciudad de Axioma, junto con sus tecnologías y conocimientos arcanos.
+Su principal legado conocido es la propia [[Ciudad-Estado de Axioma|ciudad de Axioma]], junto con sus tecnologías y conocimientos arcanos.
 
 La existencia de estos avances demuestra que determinadas ramas del conocimiento antiguo superaban ampliamente a sus equivalentes contemporáneas.
 

@@ -10,7 +10,7 @@ Este acontecimiento marcó el inicio del [[Calendario del Alba]].
 
 - Derrota y fragmentación del Imperio de Ajax.
 - Reconstrucción de [[Drakkenfikken]].
-- Reconstrucción de la ciudad de [[Axioma]].
+- Reconstrucción de la ciudad de [[Ciudad-Estado de Axioma|Axioma]].
 - Consolidación de la Alianza de los Pueblos Libres.
 - Retiro progresivo de [[Los Inigualables]].
 - Expansión de la [[Disonancia Magica]].
